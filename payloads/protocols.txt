@@ -1,0 +1,4 @@
+http
+https
+X-Forwarded-Scheme: http
+X-Forwarded-Scheme: https
